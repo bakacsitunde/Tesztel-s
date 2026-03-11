@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TextUtilities/TextUtilities.csproj" />
+  <Project Path="TextUtilitiesTests/TextUtilitiesTests.csproj" />
+</Solution>
